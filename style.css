@@ -1,0 +1,60 @@
+*{
+    background-color: #f0f7ff;
+  
+}
+
+
+#username{
+    height: 30px;
+    width: 300px;
+    border:2px solid rgb(219, 222, 222);
+    border-radius: 7px;
+}
+#pass{
+    height: 30px;
+    width: 300px;
+    border:2px solid rgb(219, 222, 222);
+    border-radius: 7px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    position: relative;
+    left: 98px;
+}
+#log{
+background-color: rgb(41, 41, 247);
+color: white;
+border-radius:15px;
+border-color: rgb(41, 41, 247);
+width: 300px;
+height: 30px;
+}
+#Create{
+    color: blue;
+    border-radius:15px;
+    width: 300px;
+    height: 30px;
+    border: 1px solid blue;
+    position: relative;
+    top: 120px;
+}
+#picture{
+    position:relative;
+    left: 715px; 
+    top: 100px;
+
+    
+}
+footer{
+    position: relative;
+    left: 110px;
+    top: 125px
+}
+#main{
+    display:flex;
+    justify-content: center;
+    position: relative;
+    top:200px;
+   
+}
